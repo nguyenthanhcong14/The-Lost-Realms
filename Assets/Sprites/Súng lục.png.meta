@@ -1,0 +1,303 @@
+fileFormatVersion: 2
+guid: 3cd565f8c4c72fe498765b7362c3728b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1464433983652743804
+    second: "S\xFAng l\u1EE5c_0"
+  - first:
+      213: -8885778883855687062
+    second: "S\xFAng l\u1EE5c_1"
+  - first:
+      213: 5063775347167246399
+    second: "S\xFAng l\u1EE5c_2"
+  - first:
+      213: -7419019010362006777
+    second: "S\xFAng l\u1EE5c_3"
+  - first:
+      213: -495430687954759610
+    second: "S\xFAng l\u1EE5c_4"
+  - first:
+      213: -4573004123869360719
+    second: "S\xFAng l\u1EE5c_5"
+  - first:
+      213: -2799972427308546920
+    second: "S\xFAng l\u1EE5c_6"
+  - first:
+      213: -634170246824493292
+    second: "S\xFAng l\u1EE5c_7"
+  - first:
+      213: -4542729402348807396
+    second: "S\xFAng l\u1EE5c_8"
+  - first:
+      213: 713647489806768090
+    second: "S\xFAng l\u1EE5c_9"
+  - first:
+      213: 7128855370610464420
+    second: "S\xFAng l\u1EE5c_10"
+  - first:
+      213: 8034494809886321173
+    second: "S\xFAng l\u1EE5c_11"
+  - first:
+      213: -8859426855880212789
+    second: "S\xFAng l\u1EE5c_12"
+  - first:
+      213: -871901847087235031
+    second: "S\xFAng l\u1EE5c_13"
+  - first:
+      213: -2075169403820132114
+    second: "S\xFAng l\u1EE5c_14"
+  - first:
+      213: 3417666480072775157
+    second: "S\xFAng l\u1EE5c_15"
+  - first:
+      213: -6361946828715207062
+    second: "S\xFAng l\u1EE5c_16"
+  - first:
+      213: -742225619511987507
+    second: "S\xFAng l\u1EE5c_17"
+  - first:
+      213: -6402609266614910419
+    second: "S\xFAng l\u1EE5c_18"
+  - first:
+      213: -3403744480562972485
+    second: "S\xFAng l\u1EE5c_19"
+  - first:
+      213: 286673021781739366
+    second: "S\xFAng l\u1EE5c_20"
+  - first:
+      213: -6645417982214222175
+    second: "S\xFAng l\u1EE5c_21"
+  - first:
+      213: -7745108805218643270
+    second: "S\xFAng l\u1EE5c_22"
+  - first:
+      213: 3114045689878184421
+    second: "S\xFAng l\u1EE5c_23"
+  - first:
+      213: -9104595475930189132
+    second: "S\xFAng l\u1EE5c_24"
+  - first:
+      213: 5876112134129224004
+    second: "S\xFAng l\u1EE5c_25"
+  - first:
+      213: -2052096071180940370
+    second: "S\xFAng l\u1EE5c_26"
+  - first:
+      213: 2280254662248127675
+    second: "S\xFAng l\u1EE5c_27"
+  - first:
+      213: -452162112900535599
+    second: "S\xFAng l\u1EE5c_28"
+  - first:
+      213: -6156352077755145128
+    second: "S\xFAng l\u1EE5c_29"
+  - first:
+      213: -8274877420603239839
+    second: "S\xFAng l\u1EE5c_30"
+  - first:
+      213: 8369137135039265309
+    second: "S\xFAng l\u1EE5c_31"
+  - first:
+      213: 8237902667278811663
+    second: "S\xFAng l\u1EE5c_32"
+  - first:
+      213: -4054620377072205325
+    second: "S\xFAng l\u1EE5c_33"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "S\xFAng l\u1EE5c_0"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 387
+        width: 1869
+        height: 1258
+      alignment: 9
+      pivot: {x: 0.11783485, y: 0.2517051}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4853e5ffc094dabe0800000000000000
+      internalID: -1464433983652743804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9f3179094563754a8773326f44b500b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "S\xFAng l\u1EE5c_0": -1464433983652743804
+      "S\xFAng l\u1EE5c_1": -8885778883855687062
+      "S\xFAng l\u1EE5c_10": 7128855370610464420
+      "S\xFAng l\u1EE5c_11": 8034494809886321173
+      "S\xFAng l\u1EE5c_12": -8859426855880212789
+      "S\xFAng l\u1EE5c_13": -871901847087235031
+      "S\xFAng l\u1EE5c_14": -2075169403820132114
+      "S\xFAng l\u1EE5c_15": 3417666480072775157
+      "S\xFAng l\u1EE5c_16": -6361946828715207062
+      "S\xFAng l\u1EE5c_17": -742225619511987507
+      "S\xFAng l\u1EE5c_18": -6402609266614910419
+      "S\xFAng l\u1EE5c_19": -3403744480562972485
+      "S\xFAng l\u1EE5c_2": 5063775347167246399
+      "S\xFAng l\u1EE5c_20": 286673021781739366
+      "S\xFAng l\u1EE5c_21": -6645417982214222175
+      "S\xFAng l\u1EE5c_22": -7745108805218643270
+      "S\xFAng l\u1EE5c_23": 3114045689878184421
+      "S\xFAng l\u1EE5c_24": -9104595475930189132
+      "S\xFAng l\u1EE5c_25": 5876112134129224004
+      "S\xFAng l\u1EE5c_26": -2052096071180940370
+      "S\xFAng l\u1EE5c_27": 2280254662248127675
+      "S\xFAng l\u1EE5c_28": -452162112900535599
+      "S\xFAng l\u1EE5c_29": -6156352077755145128
+      "S\xFAng l\u1EE5c_3": -7419019010362006777
+      "S\xFAng l\u1EE5c_30": -8274877420603239839
+      "S\xFAng l\u1EE5c_31": 8369137135039265309
+      "S\xFAng l\u1EE5c_32": 8237902667278811663
+      "S\xFAng l\u1EE5c_33": -4054620377072205325
+      "S\xFAng l\u1EE5c_4": -495430687954759610
+      "S\xFAng l\u1EE5c_5": -4573004123869360719
+      "S\xFAng l\u1EE5c_6": -2799972427308546920
+      "S\xFAng l\u1EE5c_7": -634170246824493292
+      "S\xFAng l\u1EE5c_8": -4542729402348807396
+      "S\xFAng l\u1EE5c_9": 713647489806768090
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

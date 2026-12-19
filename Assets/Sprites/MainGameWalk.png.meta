@@ -1,0 +1,371 @@
+fileFormatVersion: 2
+guid: 2bf749682e2517c4b97f4e754c33d45e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8039778909765887837
+    second: MainGameWalk_0
+  - first:
+      213: -2501286896291486417
+    second: MainGameWalk_1
+  - first:
+      213: 3984273896464081625
+    second: MainGameWalk_2
+  - first:
+      213: -9137179787969205614
+    second: MainGameWalk_3
+  - first:
+      213: -7906854376055228546
+    second: MainGameWalk_4
+  - first:
+      213: 9194016891691762258
+    second: MainGameWalk_5
+  - first:
+      213: 7547755389851737389
+    second: MainGameWalk_6
+  - first:
+      213: -3254662992017787652
+    second: MainGameWalk_7
+  - first:
+      213: 8951078271052884697
+    second: MainGameWalk_8
+  - first:
+      213: -8808354603616354417
+    second: MainGameWalk_9
+  - first:
+      213: 8833724390186172666
+    second: MainGameWalk_10
+  - first:
+      213: -8434772799903677042
+    second: MainGameWalk_11
+  - first:
+      213: -1500106979842783327
+    second: MainGameWalk_12
+  - first:
+      213: 8578821283428541192
+    second: MainGameWalk_13
+  - first:
+      213: 1992406122407657834
+    second: MainGameWalk_14
+  - first:
+      213: -817309543615059075
+    second: MainGameWalk_15
+  - first:
+      213: 6794725750877501948
+    second: MainGameWalk_16
+  - first:
+      213: -713426009467318253
+    second: MainGameWalk_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainGameWalk_4
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 472
+        height: 723
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e773c7856d5354290800000000000000
+      internalID: -7906854376055228546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_5
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 19
+        width: 462
+        height: 704
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2528a38a6a5b79f70800000000000000
+      internalID: 9194016891691762258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_6
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 0
+        width: 500
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d17af89830fb860800000000000000
+      internalID: 7547755389851737389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_7
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 25
+        width: 477
+        height: 699
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf47b21b04d15d2d0800000000000000
+      internalID: -3254662992017787652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_8
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 26
+        width: 460
+        height: 699
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da23de334e983c70800000000000000
+      internalID: 8951078271052884697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_9
+      rect:
+        serializedVersion: 2
+        x: 3804
+        y: 0
+        width: 480
+        height: 722
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f35cb182072c580800000000000000
+      internalID: -8808354603616354417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainGameWalk_10
+      rect:
+        serializedVersion: 2
+        x: 4544
+        y: 25
+        width: 455
+        height: 674
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af040c0a781b79a70800000000000000
+      internalID: 8833724390186172666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4a2689759421a0c4aba245cf00389f5f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MainGameWalk_0: -8039778909765887837
+      MainGameWalk_1: -2501286896291486417
+      MainGameWalk_10: 8833724390186172666
+      MainGameWalk_11: -8434772799903677042
+      MainGameWalk_12: -1500106979842783327
+      MainGameWalk_13: 8578821283428541192
+      MainGameWalk_14: 1992406122407657834
+      MainGameWalk_15: -817309543615059075
+      MainGameWalk_16: 6794725750877501948
+      MainGameWalk_17: -713426009467318253
+      MainGameWalk_2: 3984273896464081625
+      MainGameWalk_3: -9137179787969205614
+      MainGameWalk_4: -7906854376055228546
+      MainGameWalk_5: 9194016891691762258
+      MainGameWalk_6: 7547755389851737389
+      MainGameWalk_7: -3254662992017787652
+      MainGameWalk_8: 8951078271052884697
+      MainGameWalk_9: -8808354603616354417
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

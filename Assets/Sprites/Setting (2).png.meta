@@ -1,0 +1,573 @@
+fileFormatVersion: 2
+guid: adaa9d57332ab7a4bace61ab362bcb23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4927363296023791418
+    second: Setting (2)_0
+  - first:
+      213: 1495160854615112722
+    second: Setting (2)_1
+  - first:
+      213: -9055633653398817228
+    second: Setting (2)_2
+  - first:
+      213: -7793909895622473737
+    second: Setting (2)_3
+  - first:
+      213: 3591661090751931573
+    second: Setting (2)_4
+  - first:
+      213: 570793798804364958
+    second: Setting (2)_5
+  - first:
+      213: 5811297730211132665
+    second: Setting (2)_6
+  - first:
+      213: 8835067368999612686
+    second: Setting (2)_7
+  - first:
+      213: -4061209255862069626
+    second: Setting (2)_8
+  - first:
+      213: 4038741301501040375
+    second: Setting (2)_9
+  - first:
+      213: -5696344832791768883
+    second: Setting (2)_10
+  - first:
+      213: -8917441565797738464
+    second: Setting (2)_11
+  - first:
+      213: -8957603494617094008
+    second: Setting (2)_12
+  - first:
+      213: -336590558860974263
+    second: Setting (2)_13
+  - first:
+      213: -5925349473297989953
+    second: Setting (2)_14
+  - first:
+      213: -91478802026499844
+    second: Setting (2)_15
+  - first:
+      213: 5708281942965279365
+    second: Setting (2)_16
+  - first:
+      213: 7182274765149377605
+    second: Setting (2)_17
+  - first:
+      213: 3485296658499704984
+    second: Setting (2)_18
+  - first:
+      213: -527546377626196221
+    second: Setting (2)_19
+  - first:
+      213: 4321940828021227585
+    second: Setting (2)_20
+  - first:
+      213: -1152143348068166715
+    second: Setting (2)_21
+  - first:
+      213: 6176100369127391339
+    second: Setting (2)_22
+  - first:
+      213: -3941693710539267535
+    second: Setting (2)_23
+  - first:
+      213: 5707975743618445694
+    second: Setting (2)_24
+  - first:
+      213: -373379709805016322
+    second: Setting (2)_25
+  - first:
+      213: 8761213813768762848
+    second: Setting (2)_26
+  - first:
+      213: 3031824153922434487
+    second: Setting (2)_27
+  - first:
+      213: -1355284525716385969
+    second: Setting (2)_28
+  - first:
+      213: -2253556663529643209
+    second: Setting (2)_29
+  - first:
+      213: 9026522408073859287
+    second: Setting (2)_30
+  - first:
+      213: -1636686364515377746
+    second: Setting (2)_31
+  - first:
+      213: 319860059589079074
+    second: Setting (2)_32
+  - first:
+      213: -2237499128174450813
+    second: Setting (2)_33
+  - first:
+      213: -2548458615854906384
+    second: Setting (2)_34
+  - first:
+      213: 5851624849433791653
+    second: Setting (2)_35
+  - first:
+      213: 6750878781949223965
+    second: Setting (2)_36
+  - first:
+      213: 5920931047361216377
+    second: Setting (2)_37
+  - first:
+      213: -8569743827004300710
+    second: Setting (2)_38
+  - first:
+      213: -2598170092928872080
+    second: Setting (2)_39
+  - first:
+      213: 7291240886168203792
+    second: Setting (2)_40
+  - first:
+      213: 1970332842977209097
+    second: Setting (2)_41
+  - first:
+      213: 2362924878232263221
+    second: Setting (2)_42
+  - first:
+      213: -9136815801804236847
+    second: Setting (2)_43
+  - first:
+      213: -331097448088746251
+    second: Setting (2)_44
+  - first:
+      213: 7267726552291055761
+    second: Setting (2)_45
+  - first:
+      213: -2102055402418652415
+    second: Setting (2)_46
+  - first:
+      213: -765265951604600442
+    second: Setting (2)_47
+  - first:
+      213: -3613216039836909745
+    second: Setting (2)_48
+  - first:
+      213: -1083019423651753588
+    second: Setting (2)_49
+  - first:
+      213: -9083425296168426400
+    second: Setting (2)_50
+  - first:
+      213: -2777795937079163834
+    second: Setting (2)_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Setting (2)_0
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 2326
+        width: 1071
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c83435403d7e9bb0800000000000000
+      internalID: -4927363296023791418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1838
+        width: 733
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4363719cb2de35280800000000000000
+      internalID: -9055633653398817228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_10
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1312
+        width: 714
+        height: 321
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0905b1e8482f0b0800000000000000
+      internalID: -5696344832791768883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_13
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1494
+        width: 934
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94767588ba0345bf0800000000000000
+      internalID: -336590558860974263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_15
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 166
+        width: 918
+        height: 930
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf07bb4a3800bbef0800000000000000
+      internalID: -91478802026499844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_32
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1297
+        width: 826
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22074ad870f507400800000000000000
+      internalID: 319860059589079074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_33
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 1033
+        width: 202
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3876aefc56ec2f0e0800000000000000
+      internalID: -2237499128174450813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_37
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 855
+        width: 110
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ffb89ca6f5b2250800000000000000
+      internalID: 5920931047361216377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_38
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 853
+        width: 108
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52ef4fc467221980800000000000000
+      internalID: -8569743827004300710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Setting (2)_39
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 859
+        width: 114
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0715ee0f01271fbd0800000000000000
+      internalID: -2598170092928872080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e627e5c7bae7dd6498b363a88e621bd8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Setting (2)_0: -4927363296023791418
+      Setting (2)_1: 1495160854615112722
+      Setting (2)_10: -5696344832791768883
+      Setting (2)_11: -8917441565797738464
+      Setting (2)_12: -8957603494617094008
+      Setting (2)_13: -336590558860974263
+      Setting (2)_14: -5925349473297989953
+      Setting (2)_15: -91478802026499844
+      Setting (2)_16: 5708281942965279365
+      Setting (2)_17: 7182274765149377605
+      Setting (2)_18: 3485296658499704984
+      Setting (2)_19: -527546377626196221
+      Setting (2)_2: -9055633653398817228
+      Setting (2)_20: 4321940828021227585
+      Setting (2)_21: -1152143348068166715
+      Setting (2)_22: 6176100369127391339
+      Setting (2)_23: -3941693710539267535
+      Setting (2)_24: 5707975743618445694
+      Setting (2)_25: -373379709805016322
+      Setting (2)_26: 8761213813768762848
+      Setting (2)_27: 3031824153922434487
+      Setting (2)_28: -1355284525716385969
+      Setting (2)_29: -2253556663529643209
+      Setting (2)_3: -7793909895622473737
+      Setting (2)_30: 9026522408073859287
+      Setting (2)_31: -1636686364515377746
+      Setting (2)_32: 319860059589079074
+      Setting (2)_33: -2237499128174450813
+      Setting (2)_34: -2548458615854906384
+      Setting (2)_35: 5851624849433791653
+      Setting (2)_36: 6750878781949223965
+      Setting (2)_37: 5920931047361216377
+      Setting (2)_38: -8569743827004300710
+      Setting (2)_39: -2598170092928872080
+      Setting (2)_4: 3591661090751931573
+      Setting (2)_40: 7291240886168203792
+      Setting (2)_41: 1970332842977209097
+      Setting (2)_42: 2362924878232263221
+      Setting (2)_43: -9136815801804236847
+      Setting (2)_44: -331097448088746251
+      Setting (2)_45: 7267726552291055761
+      Setting (2)_46: -2102055402418652415
+      Setting (2)_47: -765265951604600442
+      Setting (2)_48: -3613216039836909745
+      Setting (2)_49: -1083019423651753588
+      Setting (2)_5: 570793798804364958
+      Setting (2)_50: -9083425296168426400
+      Setting (2)_51: -2777795937079163834
+      Setting (2)_6: 5811297730211132665
+      Setting (2)_7: 8835067368999612686
+      Setting (2)_8: -4061209255862069626
+      Setting (2)_9: 4038741301501040375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

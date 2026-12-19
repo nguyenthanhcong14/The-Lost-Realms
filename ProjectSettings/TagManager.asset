@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - PlayerBullet
+  - Enemy
+  - Energy
+  - Explosion
+  - EnemyBullet
+  - Bush
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Main
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Ground
+    uniqueID: 486122239
+    locked: 0
+  - name: Grass
+    uniqueID: 257611267
+    locked: 0
+  - name: Rock
+    uniqueID: 773916153
+    locked: 0
+  - name: Trees
+    uniqueID: 3886225135
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 2980427057
+    locked: 0
+  - name: PlayerBullet
+    uniqueID: 2997296789
+    locked: 0
+  - name: Gun
+    uniqueID: 504389563
+    locked: 0
+  - name: Enemy
+    uniqueID: 4143755003
+    locked: 0
+  - name: Blood
+    uniqueID: 2104690729
+    locked: 0
+  - name: HpBar
+    uniqueID: 2510734449
+    locked: 0
+  - name: Energy
+    uniqueID: 1002644481
+    locked: 0
+  - name: Explosion
+    uniqueID: 1227818643
+    locked: 0
+  - name: HUD
+    uniqueID: 1671662803
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
