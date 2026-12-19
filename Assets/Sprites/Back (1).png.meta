@@ -139,7 +139,7 @@ TextureImporter:
         width: 1345
         height: 756
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -157,11 +157,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1411
-        y: 57
+        y: 54
         width: 1270
         height: 678
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,11 +174,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Back (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 168
+        width: 775
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde2bc71742453f4ca9266ce9624cb5c
+      internalID: -1258939551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7ca98664f179b184cb49bd9db1e4f08f
     internalID: 0
     vertices: []
     indices: 
@@ -190,6 +212,7 @@ TextureImporter:
     nameFileIdTable:
       Back (1)_0: 6467116978477127408
       Back (1)_1: -1713259958266513227
+      Back (1)_2: -1258939551
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -170,6 +170,7 @@ GameObject:
   - component: {fileID: 212434979}
   - component: {fileID: 212434978}
   - component: {fileID: 212434977}
+  - component: {fileID: 212434980}
   m_Layer: 5
   m_Name: Store
   m_TagString: Untagged
@@ -278,6 +279,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 212434975}
   m_CullTransparentMesh: 1
+--- !u!114 &212434980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 212434975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22f9d10e17a41d04ab3b369bb619dc19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HomeOpenStoreButton
+  storeSceneName: Store
+  preventDoubleClick: 1
 --- !u!1 &257367991
 GameObject:
   m_ObjectHideFlags: 0
@@ -759,6 +774,7 @@ GameObject:
   - component: {fileID: 848177067}
   - component: {fileID: 848177066}
   - component: {fileID: 848177065}
+  - component: {fileID: 848177068}
   m_Layer: 5
   m_Name: Items
   m_TagString: Untagged
@@ -867,6 +883,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 848177063}
   m_CullTransparentMesh: 1
+--- !u!114 &848177068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 848177063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deb3d1388ead9094eab7c7198d9d14f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HomeOpenItemsButton
+  itemsSceneName: Items
+  preventDoubleClick: 1
 --- !u!1 &855642846
 GameObject:
   m_ObjectHideFlags: 0
